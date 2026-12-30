@@ -1,0 +1,52 @@
+{
+  "name": "معمل الخطوط — حقيبة المصمم",
+  "short_name": "معمل الخطوط",
+  "description": "جرّب ١١٢ خط عربي وإنجليزي بجملة واحدة، أضف خطوطك، وولّد لوحات ومقاسات وأزواج خطوط.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#f2efe8",
+  "theme_color": "#c2402a",
+  "categories": ["design", "productivity", "utilities"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "المعمل",
+      "url": "./#/lab",
+      "description": "جرّب كل الخطوط بجملة واحدة"
+    },
+    {
+      "name": "الحقيبة",
+      "url": "./#/bag",
+      "description": "أضف خطوط وامسحها"
+    },
+    {
+      "name": "المشروع",
+      "url": "./#/project",
+      "description": "صدّر نظامك البصري"
+    }
+  ]
+}
