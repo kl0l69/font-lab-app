@@ -1,0 +1,34 @@
+CREDITS — LUTs (CUBE)
+=====================
+
+28 LUT سينمائي/فيلمي، كلهم بصيغة .cube (33 نقطة، sRGB in / sRGB out).
+المصدر: monoproxy/m-mode-luts — https://github.com/monoproxy/m-mode-luts
+
+ثلاث مجموعات، وكل مجموعة ترخيصها مختلف — انتبه للفروق:
+
+1) luts/original — 12 LUT
+   الترخيص: CC BY 4.0
+   يعني: استخدام تجاري مسموح، بس لازم تنسب العمل:
+   "LUTs by M-MODE (https://m-mode.cam), CC BY 4.0"
+   الملفات: BLEACH-B, BLUE-S, CHROME-C, CINE-G, FADE-M, GOLD-H, MONO-W, MOSS-G,
+   NOIR-K, ROSE-P, TEAL-O, WARM-Y
+
+2) luts/spektrafilm — 15 LUT (محاكاة أفلام حقيقية)
+   الترخيص: CC BY-SA 4.0
+   يعني: استخدام تجاري مسموح مع نسبة العمل لـ Andrea Volpato / spektrafilm،
+   ولو عدّلت ملف الـ LUT نفسه وشاركته لازم تشاركه بنفس الترخيص.
+   (استخدامه في تصاميمك مش "تعديل للملف" — ده استخدام عادي.)
+   الملفات: C200, EKTACHROME E100, EKTAR 100, GOLD 200, KODACHROME 64,
+   PORTRA 160, PORTRA 400, PORTRA 800, PRO 400H, PROVIA 100F, SUPERIA 400,
+   ULTRAMAX 400, VELVIA 100, VISION3 250D, VISION3 500T
+
+3) luts/t3mujinpack — 1 LUT
+   الترخيص: MIT (نسبة العمل لـ João Almeida)
+   الملف: TRI-X 400 (أبيض وأسود)
+
+نصوص التراخيص الكاملة موجودة في نفس الفولدر (ملفات LICENSE و ATTRIBUTION).
+
+الاستخدام في فوتوشوب
+--------------------
+Layer > New Adjustment Layer > Color Lookup > في خانة 3DLUT File اختار Load 3D LUT
+واختار ملف الـ .cube. بعدها قلل الـ Opacity أو غيّر الـ Blend Mode لو التأثير قوي.

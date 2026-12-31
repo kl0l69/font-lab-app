@@ -1,0 +1,37 @@
+CREDITS — إضافات الخطوط (الدفعة التانية)
+========================================
+
+الملف ده بيكمّل CREDITS.txt. الدفعة التانية دي هي الخطوط العرضية (display) اللي
+المصممين بيستخدموها فعليًا في ٢٠٢٥–٢٠٢٦، وزيادة على الخطوط الأساسية.
+
+خطوط إنجليزي مضافة — Fontshare (Indian Type Foundry)
+----------------------------------------------------
+الترخيص: ITF Free Font License — مجاني للاستخدام الشخصي والتجاري، ويجوز استخدامه
+جوه التصاميم المطبوعة والرقمية والمواقع والتطبيقات. الممنوع الوحيد: إعادة توزيع
+ملفات الخط نفسه أو بيعه كخط.
+المصدر: fontshare.com
+
+العائلات (Otf، أوزان Regular/Medium/Semibold أو Bold):
+Clash Display, Clash Grotesk, Cabinet Grotesk, Satoshi, General Sans, Switzer,
+Boska, Zodiak, Sentient, Gambetta, Erode, Supreme, Author, Nippo, Synonym,
+Bespoke Sans, Bespoke Serif, Chillax, Melodrama, Panchang, Tanker, Alpino,
+Amulya, Bevellier, Chubbo, Excon, Expose, Familjen Grotesk, Hoover, Kihim, Kola,
+Neco, New Title, Plein, Ranade, Recia, Roundo, Styro, Tabular, Technor,
+Trench Slab, Bonny, Quilon, Sharpie, Stardom, Britney, Array, Pilcrow Rounded,
+Gambarino.
+
+خطوط عربي مضافة — Google Fonts
+------------------------------
+الترخيص: SIL Open Font License 1.1 (نفس نص الترخيص الموجود في فولدر خطوط عربي).
+العائلات: Blaka, Blaka Hollow, Blaka Ink, Qahiri, Reem Kufi Fun, Aref Ruqaa Ink,
+Cairo Play, Markazi Text, Mirza, Harmattan, Katibeh, Gulzar, Scheherazade New,
+Vibes, Alkalami, Alyamama, Noto Sans Arabic.
+
+ليه الزيادة دي
+--------------
+الدفعة الأولى كانت خطوط نص أساسية (Inter, Cairo, Tajawal…) — كويسة للشغل اليومي
+بس مش هي اللي بتعمل الهيدلاين. الدفعة دي هي اللي بتفرق في البوستر والبراندنج:
+Clash Display وCabinet Grotesk وPanchang وTechnor للعناوين الكبيرة، Satoshi
+وSwitzer وGeneral Sans لواجهات ويب نظيفة، Boska وSentient وZodiak وGambetta
+للإديتوريال والسيريف الحديث، Melodrama وBonny وSharpie وBritney للديكور،
+وBlaka وQahiri وReem Kufi Fun وCairo Play للعربي العرضي.

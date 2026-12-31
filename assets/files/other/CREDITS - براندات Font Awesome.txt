@@ -1,0 +1,26 @@
+براندات إضافية — من مجموعة Font Awesome
+=======================================
+
+البراندات دي مش موجودة في Simple Icons (الشركات طلبت شيل علامتها من المجموعة)،
+فجبتها من Font Awesome Free، والترخيص مختلف فلازم يتسجل:
+
+- linkedin.svg
+- slack.svg
+- amazon.svg
+- openai.svg
+
+الترخيص: Font Awesome Free — الأيقونات تحت CC BY 4.0 (Creative Commons Attribution).
+يعني الاستخدام التجاري مسموح، بس لازم تنسب الشغل لصاحبه. الصيغة المعتمدة عندهم:
+
+    Font Awesome Free (https://fontawesome.com) by Fonticons, Inc.,
+    licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+حط السطر ده في أي شغل تجاري بتستخدم فيه الأيقونات الأربعة دي (في صفحة credits،
+أو ملف المشروع، أو وصف الفيديو). الأيقونات التانية في الفولدر من Simple Icons
+وهي CC0 ومش محتاجة أي نسبة.
+
+نص الترخيص الكامل: LICENSE - Font Awesome Free (CC BY 4.0).txt
+
+غير موجود: Canva — مش موجودة في Simple Icons ولا Font Awesome ولا Tabler،
+فمافيش نسخة مرخصة أعرف أضمنها. لو لازم، تنزل من صفحة Canva نفسها أو من
+مجموعة مدفوعة.

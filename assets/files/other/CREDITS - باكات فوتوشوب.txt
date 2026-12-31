@@ -1,0 +1,60 @@
+CREDITS — باكات فوتوشوب (فرش / ستايلات / تدرجات / أشكال)
+=========================================================
+
+المصدر: MyPhotoshopBrushes — myphotoshopbrushes.com
+ترخيص كل باك: "Free for Commercial Use"
+- مجاني في الشغل الشخصي والتجاري.
+- مفيش شرط ذكر.
+- ممنوع إعادة رفع الملفات نفسها أو بيعها كملفات مستقلة (استخدامها جوه تصاميمك مسموح).
+
+فرش ABR — فولدر "فرش ABR (Brushes)"
+------------------------------------
+1. 12 Hair Painting Brushes for Waves and Curls (33 KB) — /resources/4319
+2. 18 Free Frost & Ice Photoshop Brushes (6.4 MB) — /resources/4284
+3. 40 Free Stars & Sparkles Photoshop Brushes (5.7 MB) — /resources/4279
+
+ستايلات ASL — فولدر "ستايلات ASL (Layer Styles)"
+-----------------------------------------------
+1. 8 Jelly Text Styles (2.4 KB) — /resources/3977
+2. Gold Paint Photoshop Styles (15.3 MB) — /resources/4009
+
+تدرجات GRD — فولدر "تدرجات GRD (Gradients)"
+-------------------------------------------
+1. Metallic Gradients: Silver, Chrome, Copper (109 KB) — /resources/4320
+2. 30 Original Gradients (7 KB) — /resources/3019
+3. Golden Metal Gradients (4.9 KB) — /resources/3018
+4. 75 Photoshop Gradients (68 KB) — /resources/3009
+
+أشكال CSH — فولدر "أشكال CSH (Custom Shapes)"
+---------------------------------------------
+1. Retro Stars & Sparkles – 24 Custom Shapes (74 KB) — /resources/4295
+2. 40 Free Hand-Drawn Arrow Custom Shapes (130 KB) — /resources/4286
+3. Free Minimal Style Shapes (301 KB) — /resources/4206
+4. Victorian Frames, Ornate Corners and Dividers (863 KB) — /resources/4292
+5. Zodiac Signs Custom Shapes (45 KB) — /resources/4201
+
+التركيب في فوتوشوب
+------------------
+- فرش: لوحة Brushes → ☰ → Import Brushes.
+- ستايلات: لوحة Styles → ☰ → Import Styles.
+- تدرجات: لوحة Gradients → ☰ → Import Gradients.
+- أشكال: أداة Custom Shape (U) → من شريط الخيارات ☰ → Import Shapes.
+
+دفعة تانية
+==========
+ستايلات ASL (إضافة) — /resources/3947 (Old Gold 2)، /resources/3946 (Old Gold 1)
+
+باترن PAT — فولدر "باترن PAT (Patterns)"
+----------------------------------------
+1. Jelly Beans Day free Pattern (13.6 MB) — /resources/4220
+2. 4 Free Birds Patterns (9.3 MB) — /resources/4202
+3. Watercolor Retro Free Patterns (17.6 MB) — /resources/4204
+
+موك أب PSD — فولدر "موك أب PSD (Mockups)"
+-----------------------------------------
+1. Flag Banner Mockup (8.9 MB) — /resources/4233
+2. Free PSD Ribbons Pack (6.1 MB) — /resources/4060
+3. 6 Free StartUp Icons (990 KB) — /resources/4065
+4. Dandelion Free PSD (20.6 MB) — /resources/4027
+
+تركيب الباترن: لوحة Patterns → ☰ → Import Patterns.

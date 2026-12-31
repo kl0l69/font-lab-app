@@ -1,0 +1,16 @@
+CREDITS — أوفرلاي وستروكس (Overlays)
+===================================
+
+8 فرشاة/ستروكس جافة (Dry Brush Strokes) بدقة عالية، أبيض على خلفية شفافة.
+
+المصدر: OpenGameArt — "~100 grunge brushstrokes and splatters set"
+https://opengameart.org/content/100-grunge-brushstrokes-and-splatters-set
+الترخيص: CC0 1.0 (ملك عام) — استخدام تجاري حر، تعديل حر، بدون شرط ذكر،
+وإعادة التوزيع مسموحة.
+
+الاستخدام في فوتوشوب
+--------------------
+- File > Place، أو اسحب الصورة جوه الملف.
+- غيّر الـ Blend Mode: Screen (لو عايز الستروكس يبان على غامق)،
+  Multiply (لو خلفية بيضا وعايز يبان على فاتح)، أو Overlay.
+- لو عايز تحولها فرشاة: Edit > Define Brush Preset بعد ما تعملها Grayscale.

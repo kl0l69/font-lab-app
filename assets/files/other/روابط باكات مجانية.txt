@@ -1,0 +1,67 @@
+روابط باكات مجانية — مجمّعة ومجرّبة
+====================================
+
+الملف ده مش بديل عن الفولدرات، ده قائمة بأحسن المصادر المجانية اللي تنزّل منها بنفسك.
+سبب وجوده: فيه باكات حلوة كتير ترخيصها "استخدام تجاري مجاني" بس بيمنع إعادة رفع
+الملفات نفسها في مكان تاني، فمش صح نحطها في درايف ونوزعها. تنزيلها من المصدر
+الرسمي وانت بتستخدمها في شغلك عادي 100%.
+
+فرش (Brushes .abr)
+------------------
+- myphotoshopbrushes.com/brushes — فلتر Free for Commercial Use.
+- Adobe Exchange (exchange.adobe.com) — اختار Free.
+- brusheezy.com — راجع الترخيص على كل باك.
+ملاحظة: فلتر الترخيص على الموقع أهم من عدد الفرش.
+
+ستايلات (Layer Styles .asl)
+---------------------------
+- myphotoshopbrushes.com/styles-gradients
+- Adobe Exchange — قسم Photoshop Actions & Styles.
+
+تدرجات (Gradients .grd)
+-----------------------
+- myphotoshopbrushes.com/styles-gradients
+- coolors.co / uigradients.com — تاخد الألوان وتعمل بيها Gradient في فوتوشوب
+  (Gradient panel → Save Gradients).
+
+باترن (Patterns .pat)
+---------------------
+- myphotoshopbrushes.com/patterns
+- لو عندك صورة seamless: Edit > Define Pattern، وبعدين Save Patterns من اللوحة.
+
+أشكال (Custom Shapes .csh)
+--------------------------
+- myphotoshopbrushes.com/custom-shapes
+- أي أيقونة SVG: افتحها في فوتوشوب → Layer > Vector Mask → من لوحة Paths
+  اختار Define Custom Shape.
+
+LUTs / Color Presets
+--------------------
+- iwltbap.com/free-luts — الباك المجاني (119 LUT) نزّلته وفحصته، بس مفيش ترخيص
+  مكتوب لا على الصفحة ولا في الملفات، فما حطيتوش في الحقيبة. لو استخدمته، اقرأ
+  شروطهم الأول.
+- فتوشوب بيدعم .cube من: Layer > New Adjustment Layer > Color Lookup > Load 3D LUT.
+- بديل مضمون: اعمل الـ LUT بنفسك من Color Lookup + Curves واحفظه Preset، أو
+  استخدم Camera Raw profiles الجاهزة في فوتوشوب.
+
+موك أب و PSD
+------------
+- myphotoshopbrushes.com/free-psd
+- mockupworld.co — راجع الترخيص على كل موك أب.
+
+تكستشر وأوفرلاي (CC0 — ملك عام، تحطها في درايف عادي)
+----------------------------------------------------
+- polyhaven.com/textures
+- ambientcg.com
+- opengameart.org — فلتر CC0.
+
+أيقونات
+-------
+- lucide.dev — ISC.
+- tabler.io/icons — MIT.
+- phosphor-icons.github.io — MIT.
+
+قاعدة سريعة
+-----------
+قبل ما تحمّل أي باك: دور على كلمة License في صفحته. لو مكتوب "Free for commercial use"
+يبقى تمام للشغل. لو "Personal use only" يبقى بلاش في شغل العملاء.

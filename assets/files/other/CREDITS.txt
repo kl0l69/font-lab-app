@@ -1,0 +1,78 @@
+CREDITS — Arabic fonts
+
+Every font in this folder is licensed under the SIL Open Font License 1.1 (OFL-1.1).
+OFL allows free use, including in commercial design work, and allows the files to be passed on.
+The only OFL restrictions: the fonts may not be sold on their own, and a modified version may not use the original reserved font name.
+Full licence text: 'SIL Open Font License 1.1.txt' in this folder.
+
+Source: Google Fonts (fonts.google.com). 23 families, 60 files.
+
+- Alexandria (Bold, Medium, Regular)
+    https://fonts.google.com/specimen/Alexandria
+    https://github.com/google/fonts/tree/main/ofl/alexandria
+- Almarai (Bold, Regular)
+    https://fonts.google.com/specimen/Almarai
+    https://github.com/google/fonts/tree/main/ofl/almarai
+- Amiri (Bold, Regular)
+    https://fonts.google.com/specimen/Amiri
+    https://github.com/google/fonts/tree/main/ofl/amiri
+- Aref Ruqaa (Bold, Regular)
+    https://fonts.google.com/specimen/Aref+Ruqaa
+    https://github.com/google/fonts/tree/main/ofl/arefruqaa
+- Baloo Bhaijaan 2 (Bold, Medium, Regular)
+    https://fonts.google.com/specimen/Baloo+Bhaijaan+2
+    https://github.com/google/fonts/tree/main/ofl/baloobhaijaan2
+- Cairo (Bold, Medium, Regular)
+    https://fonts.google.com/specimen/Cairo
+    https://github.com/google/fonts/tree/main/ofl/cairo
+- Changa (Bold, Medium, Regular)
+    https://fonts.google.com/specimen/Changa
+    https://github.com/google/fonts/tree/main/ofl/changa
+- El Messiri (Bold, Medium, Regular)
+    https://fonts.google.com/specimen/El+Messiri
+    https://github.com/google/fonts/tree/main/ofl/elmessiri
+- IBM Plex Sans Arabic (Bold, Medium, Regular)
+    https://fonts.google.com/specimen/IBM+Plex+Sans+Arabic
+    https://github.com/google/fonts/tree/main/ofl/ibmplexsansarabic
+- Jomhuria (Regular)
+    https://fonts.google.com/specimen/Jomhuria
+    https://github.com/google/fonts/tree/main/ofl/jomhuria
+- Kufam (Bold, Medium, Regular)
+    https://fonts.google.com/specimen/Kufam
+    https://github.com/google/fonts/tree/main/ofl/kufam
+- Lalezar (Regular)
+    https://fonts.google.com/specimen/Lalezar
+    https://github.com/google/fonts/tree/main/ofl/lalezar
+- Lemonada (Bold, Medium, Regular)
+    https://fonts.google.com/specimen/Lemonada
+    https://github.com/google/fonts/tree/main/ofl/lemonada
+- Mada (Bold, Medium, Regular)
+    https://fonts.google.com/specimen/Mada
+    https://github.com/google/fonts/tree/main/ofl/mada
+- Marhey (Bold, Medium, Regular)
+    https://fonts.google.com/specimen/Marhey
+    https://github.com/google/fonts/tree/main/ofl/marhey
+- Noto Kufi Arabic (Bold, Medium, Regular)
+    https://fonts.google.com/specimen/Noto+Kufi+Arabic
+    https://github.com/google/fonts/tree/main/ofl/notokufiarabic
+- Noto Naskh Arabic (Bold, Medium, Regular)
+    https://fonts.google.com/specimen/Noto+Naskh+Arabic
+    https://github.com/google/fonts/tree/main/ofl/notonaskharabic
+- Noto Sans Arabic (Bold, Medium, Regular)
+    https://fonts.google.com/specimen/Noto+Sans+Arabic
+    https://github.com/google/fonts/tree/main/ofl/notosansarabic
+- Rakkas (Regular)
+    https://fonts.google.com/specimen/Rakkas
+    https://github.com/google/fonts/tree/main/ofl/rakkas
+- Readex Pro (Bold, Medium, Regular)
+    https://fonts.google.com/specimen/Readex+Pro
+    https://github.com/google/fonts/tree/main/ofl/readexpro
+- Reem Kufi (Bold, Medium, Regular)
+    https://fonts.google.com/specimen/Reem+Kufi
+    https://github.com/google/fonts/tree/main/ofl/reemkufi
+- Rubik (Bold, Medium, Regular)
+    https://fonts.google.com/specimen/Rubik
+    https://github.com/google/fonts/tree/main/ofl/rubik
+- Tajawal (Bold, Medium, Regular)
+    https://fonts.google.com/specimen/Tajawal
+    https://github.com/google/fonts/tree/main/ofl/tajawal
