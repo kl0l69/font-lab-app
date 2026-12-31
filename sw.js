@@ -1,6 +1,6 @@
 /* معمل الخطوط — service worker (مسارات نسبية لنطاق التسجيل) */
 
-const VERSION = 'v2.3.0';
+const VERSION = 'v2.4.0';
 const SHELL = `fontlab-shell-${VERSION}`;
 const ASSETS = `fontlab-assets-${VERSION}`;
 const FONTS = `fontlab-fonts-${VERSION}`;
